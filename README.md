@@ -8,7 +8,7 @@ MHA-CAAS integrates competency-based assessment, mathematical examination design
 
 The project is intended for free, publicly accessible distribution without a required subscription, per-student assessment fee, or externally hosted computation service. Faculty retain control of assessment content, curricular mappings, standards, and educational decisions.
 
-## Why MHA-CAAS?
+## Purpose
 
 Competency assessment is more than examination delivery. Programs must determine what students can demonstrate, identify areas requiring development, and translate assessment evidence into curricular improvement. Conventional workflows can fragment these activities across proprietary assessment services, spreadsheets, learning management systems, and statistical packages.
 
@@ -46,20 +46,27 @@ No Python, Node.js, dedicated web server, external hosting or OS-specific instal
 ## Assessment workflow
 
 ```mermaid
+---
+config:
+  flowchart:
+    nodeSpacing: 45
+    rankSpacing: 50
+    padding: 20
+---
 flowchart TD
-    A[Define competencies and review item bank] --> B[Assemble forms using GP and MILP]
-    B --> C{Feasible and faculty approved?}
+    A["Define competencies<br/>Review item bank"] --> B["Assemble forms<br/>Preemptive GP and MILP"]
+    B --> C{"Feasible and<br/>faculty approved?"}
     C -->|No| A
-    C -->|Yes| D[Archive, export and administer]
-    D --> E[Validate imported responses and score]
-    E --> F[Individual, longitudinal and program reports]
-    E --> G[Classical diagnostics and hierarchical 3PL]
-    G --> H[Faculty calibration review]
+    C -->|Yes| D["Archive, export<br/>and administer"]
+    D --> E["Validate responses<br/>and score assessments"]
+    E --> F["Individual, longitudinal<br/>and program reports"]
+    E --> G["Classical diagnostics<br/>Hierarchical 3PL"]
+    G --> H["Faculty review<br/>of calibration"]
     H -->|Approved parameters| B
-    F --> I[Review attainment using approved standards]
-    I --> J{Confirmed deficiency?}
-    J -->|Yes| K[Optimize and authorize remediation]
-    J -->|No| L[Program review and CQI]
+    F --> I["Review attainment<br/>using approved standards"]
+    I --> J{"Confirmed<br/>deficiency?"}
+    J -->|Yes| K["Optimize and<br/>authorize remediation"]
+    J -->|No| L["Program review<br/>and CQI"]
     K --> L
     L --> A
 ```
@@ -83,9 +90,9 @@ Modified Angoff standard setting and minimum-credit remediation connect assessme
 | Delivery route | Format | Notes |
 |---|---|---|
 | Standalone | HTML | Local browser execution; distribute only the generated student file |
-| Blackboard | TXT | SJT export restricted |
-| D2L Brightspace | CSV | Supports single-best-response situational judgment test (SJT) items |
-| Canvas Classic | QTI | SJT export restricted |
+| Blackboard | TXT | Supports Multiple Choice (MC) and Open-Ended Questions.  BB import of situational judgment test (SJT) items is not yet supported. |
+| D2L Brightspace | CSV | Supports MC, SJT, Open-Ended |
+| Canvas Classic | QTI | Supports MC, Open-Ended Questions.  Canvas import of SJT items is not yet supported. |
 
 Verify scoring, item counts, accommodations, timing, response export and import in your institution's LMS before high-stakes use. LMS-hosted delivery remains dependent on the LMS infrastructure. New assessments are auto-scored; historical written-case responses may require faculty rubric scoring.
 
@@ -119,11 +126,11 @@ The manuscript and supporting verification materials document the mathematical f
 - Maintain independent institutional backups. Same-device revision backups do not protect against device loss or disk failure.
 - Use a single writing session. Concurrent cross-workstation editing is not certified.
 - SHA-256 integrity checks detect changes but do not provide encryption or authentication against a malicious writer.
-- Obtain institutional privacy, accessibility, content and assessment approvals before operational deployment.
+- Obtain institutional privacy, accessibility, content, and assessment approvals before operational deployment.
 
 ## Research and citation
 
-Fulton, L. V., et al. (in preparation). *A Closed-Loop Computational Framework for Competency-Based Education: Assessment Optimization, Hierarchical Psychometrics, and Continuous Quality Improvement.*
+Ivanitskaya, L. & Fulton, L. V., et al. (in preparation). *A Closed-Loop Computational Framework for Competency-Based Education: Assessment Optimization, Hierarchical Psychometrics, and Continuous Quality Improvement.*
 
 Related foundational work:
 
