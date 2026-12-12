@@ -34,7 +34,7 @@ MHA-CAAS connects these activities while reducing dependence on external assessm
 
 ## Quick start
 
-1. Obtain the faculty application HTML file (`MHA_CAAS_v20_8.html`) from the authorized distribution location.
+1. Obtain the faculty application HTML file (`MHA_CAAS_v21_1_dev.html`) from the authorized distribution location.
 2. Open it in an up-to-date desktop version of Google Chrome or Microsoft Edge on Windows, Linux or macOS.
 3. Connect a new, empty department data folder under appropriate institutional access controls. Grant browser access when prompted.
 4. Explore the isolated synthetic demonstration dataset before importing any operational records.
@@ -75,7 +75,7 @@ flowchart TD
 
 ### Assessment assembly
 
-The default MHA configuration uses 200-item forms, 18 primary National Center for Healthcare Leadership (NCHL) competencies, six PLOs, secondary American College of Healthcare Executives (ACHE) coverage goals, and 20 common anchors for matched forms. Hard constraints enforce the applicable blueprint, item eligibility and family restrictions. Sequential GP minimizes difficulty-distribution deviations, ACHE coverage deviations, optional Fisher-information deviations, applicable non-anchor family overlap, and historical item exposure with seeded tie-breaking. Previously attained objective values are preserved within numerical tolerances.
+The default MHA configuration uses 200-item forms, 18 primary National Center for Healthcare Leadership (NCHL) competencies, six PLOs, secondary American College of Healthcare Executives (ACHE) coverage goals, and 20 common anchors for matched forms. Hard constraints enforce the applicable blueprint, item eligibility and family restrictions. Pre-emptive Goal Programming minimizes difficulty-distribution deviations, ACHE coverage deviations, optional Fisher-information deviations, applicable non-anchor family overlap, and historical item exposure with seeded tie-breaking. Previously attained objective values are preserved within numerical tolerances.
 
 ### Hierarchical psychometrics
 
