@@ -128,6 +128,39 @@ The manuscript and supporting verification materials document the mathematical f
 - SHA-256 integrity checks detect changes but do not provide encryption or authentication against a malicious writer.
 - Obtain institutional privacy, accessibility, content, and assessment approvals before operational deployment.
 
+## Structure
+
+## Repository Organization
+
+```text
+MHA-CAAS
+│
+├── main                           Documentation
+│   └── README.md
+│
+├── code                           Current application
+│   └── MHA_CAAS_v21_1_dev.html
+│
+├── archive                        Historical research baseline
+│   └── MHA_CAAS_v20_8.html
+│
+└── Releases
+    └── v21.1-dev
+        ├── MHA_CAAS_study_runner_v4_1.zip
+        └── psychometric_v41.zip
+```
+
+### Branches
+
+- **main:** Project documentation and implementation guidance.
+- **code:** Current browser-native application.
+- **archive:** Historical application versions retained for research reproducibility.
+
+### Release Assets
+
+- **Study Runner v4.1:** Simulation source code, linking algorithms, frozen application, and execution instructions.
+- **Psychometric Results v4.1:** Complete Phase I and Phase II results, fitted parameter arrays, checkpoint databases, and statistical summaries.
+
 ## Research and citation
 
 Ivanitskaya, L. & Fulton, L. V., et al. (in preparation). *A Closed-Loop Computational Framework for Competency-Based Education: Assessment Optimization, Hierarchical Psychometrics, and Continuous Quality Improvement.*
