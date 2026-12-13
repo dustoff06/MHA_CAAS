@@ -314,13 +314,12 @@ Fulton, L., Lieneck, C., Ramamonjiarivelo, Z., Kruse, C. S., & Brooks, M. S. (20
 
 ## License and Availability
 
-MHA-CAAS is freely available without subscription fees or per-student assessment fees.
+MHA-CAAS is free and open-source software distributed under the [MIT License](https://opensource.org/license/mit). Individuals and institutions may use, modify, adapt, and redistribute the software without subscription fees, per-student assessment fees, or licensing charges, subject to the license terms.
 
-Public accessibility does not independently establish an open-source license or unrestricted redistribution rights. Applicable copyright and licensing terms govern redistribution. Bundled HiGHS and its JavaScript wrapper retain their respective third-party license notices.
+Third-party components retain their respective licenses. The MIT License does not extend to third-party assessment content for which separate rights apply.
 
-Public demonstration builds should contain only assessment content authorized for public distribution. Operational faculty builds, confidential item banks, and student assessment records must remain separate from the public repository.
+Institutions remain responsible for content development, assessment validation, faculty effort, accessibility, data governance, and secure operation.
 
-Institutions remain responsible for content development, validation, faculty effort, technical support, accessibility, and secure operation.
 
 ## Contributions and Issues
 
