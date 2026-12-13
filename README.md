@@ -1,6 +1,6 @@
 
 # MHA-CAAS
-
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/license/mit)
 **Master of Health Administration Competency Assessment and Analytics System**
 
 Current release: 21.1-dev | Research baseline: 20.8  
