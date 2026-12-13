@@ -143,6 +143,9 @@ MHA-CAAS
 │
 ├── archive                        Historical research baseline
 │   └── MHA_CAAS_v20_8.html
+|
+├── supplement                     Online resource for paper
+│   └── MHA_CAAS_v20_8.html
 │
 └── Releases
     └── v21.1-dev
